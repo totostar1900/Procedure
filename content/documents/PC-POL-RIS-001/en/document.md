@@ -17,6 +17,10 @@ references:
     articles: "International good practice: approach to identifying, assessing and treating risks"
 historique:
   - version: "0.9"
+    date: 2026-11-30
+    objet: "Minor changes"
+    par: "RCCI"
+  - version: "0.9"
     date: 2026-10-20
     objet: "Formatting: adoption dates and signatures moved to the document control sheet"
     par: "RCCI"
@@ -29,7 +33,7 @@ notes_redaction:
   - "Confirm with COSUMAF whether the FCFA 300,000,000 minimum is assessed on share capital alone or on own funds. The policy adopts the more prudent reading (own funds), given the current narrow margin."
   - "Agree with the Board of Directors the reference amount of monthly fixed costs used in Articles 13 and 14, based on the approved budget."
   - "The Information Systems Security Policy (PC-POL-SSI-001) has yet to be drafted; this policy sets its minimum requirements. The Business Continuity Plan (PC-POL-PCA-001) replaces Article 20 as soon as it is adopted."
-source: 931e94551461b5b8
+source: 34d1c76f1314aaee
 ---
 
 ## Title I — General provisions
@@ -51,7 +55,8 @@ The policy covers all the Company's activities, current and future: dealing on b
 ### Article 4 — Definitions
 
 - **Risk**: the possibility that an event prevents the Company from achieving its objectives or causes the Company, or its clients, a financial loss, a sanction or damage to its reputation.
-- **Gross risk**: the level of risk before taking control measures into account. **Net risk**: the level of risk after taking those measures into account.
+- **Gross risk**: the level of risk before taking control measures into account.
+- **Net risk**: the level of risk after taking those measures into account.
 - **Risk appetite**: the level and nature of the risks that the Company is willing to take in order to achieve its objectives.
 - **Limit**: a quantified threshold, set by the Board of Directors or Executive Management, that an indicator must not exceed.
 - **Alert threshold**: a level, short of the limit, that triggers notification and action before the limit is reached.
