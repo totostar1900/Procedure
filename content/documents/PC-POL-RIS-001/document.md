@@ -3,45 +3,49 @@ id: PC-POL-RIS-001
 titre: Politique de gestion des risques
 type: Politique
 domaine: Risques
-version: "0.9"
+version: '0.9'
 statut: Projet
 confidentialite: Interne
 proprietaire: Responsable de la conformité et du contrôle interne (RCCI)
 redige_par: Responsable de la conformité et du contrôle interne (RCCI)
 verifie_par: Directeur Général
 approuve_par: Conseil d'Administration
-date_approbation:
-date_effet:
+date_approbation: null
+date_effet: null
 prochaine_revue: 12 mois après adoption
-diffusion: Administrateurs, Direction Générale, directeurs et responsables de service
+diffusion: 'Administrateurs, Direction Générale, directeurs et responsables de service'
 public: false
-resume: Comment Purpose Capital S.A. identifie, mesure, limite et suit les risques qu'elle prend — appétence et limites, organisation en trois lignes de maîtrise, cartographie, risques par catégorie, incidents, nouveaux produits, indicateurs et compte rendu au Conseil et à la COSUMAF.
+resume: 'Comment Purpose Capital S.A. identifie, mesure, limite et suit les risques qu''elle prend — appétence et limites, organisation en trois lignes de maîtrise, cartographie, risques par catégorie, incidents, nouveaux produits, indicateurs et compte rendu au Conseil et à la COSUMAF.'
 references:
   - ref: RG-COSUMAF-2023
-    articles: "Approche par les risques et cartographie des risques transmise à la COSUMAF avant le 31 mars avec le rapport annuel de contrôle interne (art. 5) ; normes prudentielles fixées par la COSUMAF (art. 11) ; fonction de gestion des risques soumise à carte professionnelle (art. 13) ; capital social minimum des sociétés de bourse"
+    articles: Approche par les risques et cartographie des risques transmise à la COSUMAF avant le 31 mars avec le rapport annuel de contrôle interne (art. 5) ; normes prudentielles fixées par la COSUMAF (art. 11) ; fonction de gestion des risques soumise à carte professionnelle (art. 13) ; capital social minimum des sociétés de bourse
   - ref: REG-01-22
     articles: Organisation et obligations des intermédiaires du marché financier régional
   - ref: AUSCGIE
-    articles: Capitaux propres inférieurs à la moitié du capital social, responsabilité du conseil d'administration
+    articles: 'Capitaux propres inférieurs à la moitié du capital social, responsabilité du conseil d''administration'
   - ref: OICV-PRINCIPES
-    articles: "Bonne pratique internationale : capital, contrôle interne et gestion des risques des intermédiaires de marché"
+    articles: 'Bonne pratique internationale : capital, contrôle interne et gestion des risques des intermédiaires de marché'
   - ref: BCBS-RO
-    articles: "Bonne pratique internationale : principes de saine gestion du risque opérationnel et de résilience"
+    articles: 'Bonne pratique internationale : principes de saine gestion du risque opérationnel et de résilience'
   - ref: ISO-31000
-    articles: "Bonne pratique internationale : démarche d'identification, d'évaluation et de traitement des risques"
+    articles: 'Bonne pratique internationale : démarche d''identification, d''évaluation et de traitement des risques'
 historique:
-  - version: "0.9"
-    date: 2026-10-20
-    objet: "Mise en forme : dates d'adoption et signatures reportées dans la fiche de maîtrise documentaire"
+  - version: '0.9'
+    date: '2026-11-30'
+    objet: mineur
     par: RCCI
-  - version: "0.9"
-    date: 2026-10-19
+  - version: '0.9'
+    date: '2026-10-20'
+    objet: 'Mise en forme : dates d''adoption et signatures reportées dans la fiche de maîtrise documentaire'
+    par: RCCI
+  - version: '0.9'
+    date: '2026-10-19'
     objet: Projet initial soumis au Conseil d'Administration
     par: RCCI
 notes_redaction:
-  - Les ratios prudentiels propres aux sociétés de bourse n'ont pas été trouvés dans le Règlement général de la COSUMAF ni dans les instructions publiées en 2023. Les limites de l'annexe [[annexe:A1]] sont des limites internes prudentes ; les aligner sur les normes de la COSUMAF dès qu'elles sont confirmées.
-  - Confirmer auprès de la COSUMAF si le minimum de 300 000 000 FCFA s'apprécie sur le capital social seul ou sur les fonds propres. La politique retient la lecture la plus prudente (fonds propres), compte tenu de la faible marge actuelle.
-  - Arrêter avec le Conseil d'Administration le montant de référence des charges fixes mensuelles utilisé aux articles 13 et 14, à partir du budget approuvé.
+  - 'Les ratios prudentiels propres aux sociétés de bourse n''ont pas été trouvés dans le Règlement général de la COSUMAF ni dans les instructions publiées en 2023. Les limites de l''annexe [[annexe:A1]] sont des limites internes prudentes ; les aligner sur les normes de la COSUMAF dès qu''elles sont confirmées.'
+  - 'Confirmer auprès de la COSUMAF si le minimum de 300 000 000 FCFA s''apprécie sur le capital social seul ou sur les fonds propres. La politique retient la lecture la plus prudente (fonds propres), compte tenu de la faible marge actuelle.'
+  - 'Arrêter avec le Conseil d''Administration le montant de référence des charges fixes mensuelles utilisé aux articles 13 et 14, à partir du budget approuvé.'
   - La Politique de sécurité des systèmes d'information (PC-POL-SSI-001) reste à rédiger ; la présente politique en fixe les exigences minimales. Le Plan de continuité d'activité (PC-POL-PCA-001) remplace l'article 20 dès son adoption.
 ---
 
@@ -64,7 +68,8 @@ La politique couvre toutes les activités de la Société, actuelles et futures 
 ### Article 4 — Définitions
 
 - **Risque** : possibilité qu'un événement empêche la Société d'atteindre ses objectifs ou lui cause, ou cause à ses clients, une perte financière, une sanction ou une atteinte à sa réputation.
-- **Risque brut** : niveau du risque avant prise en compte des dispositifs de maîtrise. **Risque net** : niveau du risque après prise en compte de ces dispositifs.
+- **Risque brut** : niveau du risque avant prise en compte des dispositifs de maîtrise. 
+- **Risque net** : niveau du risque après prise en compte de ces dispositifs.
 - **Appétence pour le risque** : niveau et nature des risques que la Société accepte de prendre pour atteindre ses objectifs.
 - **Limite** : seuil chiffré, fixé par le Conseil d'Administration ou la Direction Générale, qu'un indicateur ne doit pas dépasser.
 - **Seuil d'alerte** : niveau, en deçà de la limite, qui déclenche une information et une action avant que la limite ne soit atteinte.
@@ -282,4 +287,3 @@ Chaque collaborateur est formé à la présente politique à son arrivée et cha
 La politique, la déclaration d'appétence et les limites sont revues au moins une fois par an, et à chaque évolution significative des activités, de la réglementation ou du profil de risque. Toute modification est approuvée par le Conseil d'Administration.
 
 La présente politique entre en vigueur à la date de son adoption par le Conseil d'Administration, indiquée dans la fiche de maîtrise documentaire.
-
