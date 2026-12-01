@@ -17,6 +17,10 @@ references:
     articles: "Comparable jurisdiction: US rule on the protection of a broker-dealer's customer funds and securities"
 historique:
   - version: "0.9"
+    date: 2026-12-01
+    objet: "Minor"
+    par: "RCCI"
+  - version: "0.9"
     date: 2026-10-20
     objet: "Formatting: adoption dates and signatures moved to the document control sheet"
     par: "RCCI"
@@ -29,7 +33,7 @@ notes_redaction:
   - "On 9 October 2026 the bank refused to open one account per client: the cash of all clients is therefore held in a single pooled settlement account. This is acceptable, provided that the cash journal shows at all times to whom each franc belongs and that the bank acknowledges in writing that this account is a third-party funds account (Appendix [[annexe:A4]])."
   - "Obtain the acknowledgement letter in Appendix [[annexe:A4]] from the bank, the primary dealer(s) (SVT) and the central securities depository; check with legal counsel the scope of protection from attachment under Cameroonian and OHADA law."
   - "Confirm with COSUMAF the form and timing of notification in the event of an unresolved discrepancy, and whether a periodic reconciliation must be submitted to it."
-source: ec44d2033ef998f1
+source: 7c4f91e5065e4232
 ---
 
 ## Title I — General provisions
@@ -76,7 +80,7 @@ Client assets do not belong to the Company. If the Company became insolvent, its
 
 ### Article 6 — Incoming transfers
 
-As the settlement account is shared by all clients, a transfer can be allocated to a client only by its payment reference. The desk:
+As the settlement account is shared by all clients, a transfer can be allocated to a client only by its payment reference. The Operations Officer:
 
 - records each credit on the statement as soon as it is read, even if it does not yet know to whom it belongs;
 - allocates the credit to the client after checking the payment reference, the name of the payer and the amount; a system may propose a match, a person confirms it;
@@ -95,7 +99,7 @@ Commissions and fees due to the Company are taken from the client account only o
 
 ### Article 8 — Accounts opened and notice to third parties
 
-The desk keeps a list of all accounts in which client assets are held (Appendix [[annexe:A5]]). For each one, the Company obtains from the account keeper an **acknowledgement letter** (Appendix [[annexe:A4]]) by which the account keeper acknowledges that:
+The Operations Officer or back office keeps a list of all accounts in which client assets are held (Appendix [[annexe:A5]]). For each one, the Company obtains from the account keeper an **acknowledgement letter** (Appendix [[annexe:A4]]) by which the account keeper acknowledges that:
 
 - the account contains assets belonging to the Company's clients, and not to the Company;
 - it may not set them off against a debt of the Company or exercise any right of retention or security over them;
@@ -107,21 +111,21 @@ No new account receives client assets until the letter has been signed or, faili
 
 ### Article 9 — Daily cash reconciliation
 
-Each business day, before noon, the desk compares:
+Each business day, before noon, the Operations Officer compares:
 
 - the **amount owed to clients** at the previous day's close, calculated by the Guichet from the cash journals;
 - the **balance of the segregated settlement account** at the same date, as shown on the bank statement, less any own-funds buffer.
 
-It records the reconciliation in the Guichet with the supporting document (the day's statement) and Appendix [[annexe:A1]]. A discrepancy is never recorded without an explanation.
+The Operations Officer records the reconciliation in the Guichet with the supporting document (the day's statement) and Appendix [[annexe:A1]]. A discrepancy is never recorded without an explanation.
 
 ### Article 10 — Securities reconciliation
 
-- **Each business day** on which there has been a movement: the desk checks that each purchase, sale, subscription, redemption, coupon or repayment appears both in the Guichet and on the account keeper's notice or statement.
-- **Each month**, on the last business day: the desk compares, line by line and client by client, the positions held in the Guichet with the statements of the central securities depository, the SVTs and the CIS registers (Appendix [[annexe:A2]]).
+- **Each business day** on which there has been a movement: the Operations Officer checks that each purchase, sale, subscription, redemption, coupon or repayment appears both in the Guichet and on the account keeper's notice or statement.
+- **Each month**, on the last business day: the Operations Officer compares, line by line and client by client, the positions held in the Guichet with the statements of the central securities depository, the SVTs and the CIS registers (Appendix [[annexe:A2]]).
 
 ### Article 11 — Full monthly reconciliation
 
-Each month, the desk prepares a full reconciliation of cash and securities, signed by the desk and checked by the RCCI within the following five business days. It includes the list of open discrepancies and their status.
+Each month, the Operations Officer prepares a full reconciliation of cash and securities, signed by the Operations Officer and checked by the RCCI within the following five business days. It includes the list of open discrepancies and their status.
 
 ## Title IV — Discrepancies
 
@@ -129,8 +133,8 @@ Each month, the desk prepares a full reconciliation of cash and securities, sign
 
 | Situation | Deadline | Who | Action |
 | --- | --- | --- | --- |
-| Any discrepancy | Same day | Desk | Investigation of the cause; entry in the register of discrepancies (Appendix [[annexe:A3]]) |
-| Unexplained discrepancy | 2 business days | Desk, then RCCI | Incident report (PC-POL-RIS-001, Appendix [[annexe:PC-POL-RIS-001/A4]]) |
+| Any discrepancy | Same day | Operations Officer / Back office | Investigation of the cause; entry in the register of discrepancies (Appendix [[annexe:A3]]) |
+| Unexplained discrepancy | 2 business days | Operations Officer, then RCCI | Incident report (PC-POL-RIS-001, Appendix [[annexe:PC-POL-RIS-001/A4]]) |
 | Shortfall, whatever the amount | Same day | Chief Executive Officer | Immediate coverage from own funds (Article 13) |
 | Unresolved discrepancy | 5 business days | Chief Executive Officer and RCCI | Chairman of the Board of Directors informed |
 | Uncovered shortfall, or unresolved discrepancy | 10 business days | Chief Executive Officer | COSUMAF informed |
@@ -159,8 +163,8 @@ The person who performs the reconciliation is not the person who posted the day'
 
 | Level | Who | What | When |
 | --- | --- | --- | --- |
-| First level | Desk | Cash reconciliation; allocation of incoming transfers | Each business day |
-| First level | Desk | Line-by-line securities reconciliation | Each month |
+| First level | Operations Officer or back office | Cash reconciliation; allocation of incoming transfers | Each business day |
+| First level | Operations Officer or back office | Line-by-line securities reconciliation | Each month |
 | Second level | RCCI | Check of the full monthly reconciliation and of the register of discrepancies | Each month |
 | Second level | RCCI | Surprise check of a daily reconciliation; verification of acknowledgement letters | Each quarter |
 | Third level | Annual independent review | Effectiveness of the segregation framework | Each year |
