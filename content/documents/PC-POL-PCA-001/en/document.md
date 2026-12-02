@@ -17,6 +17,10 @@ references:
     articles: "International standard: business impact analysis, continuity strategies, exercises and continual improvement"
 historique:
   - version: "0.9"
+    date: 2026-12-02
+    objet: "Minor"
+    par: "RCCI"
+  - version: "0.9"
     date: 2026-10-20
     objet: "Formatting: adoption dates and signatures moved to the document control sheet"
     par: "RCCI"
@@ -29,7 +33,7 @@ notes_redaction:
   - "Agree with BVMAC and the Central Securities Depository the fallback procedure applicable to a member that can no longer access their systems (transmission of orders, settlement instructions), then record it in Appendix [[annexe:A2]]."
   - "Choose the temporary fallback location (shared workspace or business centre in Yaoundé) and, if possible, a support base in Douala near BVMAC."
   - "Complete the directory in Appendix [[annexe:A3]] and give a paper copy to each member of the crisis unit before entry into force."
-source: 5bd55a4ee398c2b1
+source: 913bd2937d7c2e41
 ---
 
 ## Title I — General provisions
@@ -297,4 +301,3 @@ This plan supersedes the minimum requirements of Article 20 of the Risk Manageme
 ### Article 29 — Entry into force
 
 This plan enters into force on the date of its adoption by the Board of Directors, as indicated in the document control sheet.
-
