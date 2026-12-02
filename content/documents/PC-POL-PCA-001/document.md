@@ -3,46 +3,50 @@ id: PC-POL-PCA-001
 titre: Plan de continuité d'activité
 type: Politique
 domaine: Risques
-version: "0.9"
+version: '0.9'
 statut: Projet
 confidentialite: Interne
 proprietaire: Directeur Général
 redige_par: Responsable de la conformité et du contrôle interne (RCCI)
 verifie_par: Directeur Général
 approuve_par: Conseil d'Administration
-date_approbation:
-date_effet:
+date_approbation: null
+date_effet: null
 prochaine_revue: 12 mois après adoption
 diffusion: Tous les collaborateurs ; Administrateurs
 public: false
-resume: Comment Purpose Capital S.A. continue de servir ses clients quand quelque chose ne va pas — bureau inaccessible, coupure d'électricité ou d'internet, absence d'une personne clé, cyberattaque, défaillance d'un prestataire ou d'une infrastructure de marché. Le plan s'appuie sur le travail à distance, des délais de reprise réalistes et une petite cellule de crise.
+resume: 'Comment Purpose Capital S.A. continue de servir ses clients quand quelque chose ne va pas — bureau inaccessible, coupure d''électricité ou d''internet, absence d''une personne clé, cyberattaque, défaillance d''un prestataire ou d''une infrastructure de marché. Le plan s''appuie sur le travail à distance, des délais de reprise réalistes et une petite cellule de crise.'
 references:
   - ref: RG-COSUMAF-2023
-    articles: "Approche par les risques et rapport annuel de contrôle interne (art. 5) ; protection des intérêts des clients et de leurs avoirs"
+    articles: Approche par les risques et rapport annuel de contrôle interne (art. 5) ; protection des intérêts des clients et de leurs avoirs
   - ref: LOI-CM-2024-017
     articles: Sécurité des données personnelles et conduite à tenir en cas de violation
   - ref: OICV-PCA-2015
-    articles: "Bonne pratique internationale : plan écrit, fonctions critiques, accès des clients à leurs avoirs, communication, tests et revue annuelle"
+    articles: 'Bonne pratique internationale : plan écrit, fonctions critiques, accès des clients à leurs avoirs, communication, tests et revue annuelle'
   - ref: BCBS-RO
-    articles: "Bonne pratique internationale : résilience opérationnelle et tolérance aux interruptions"
+    articles: 'Bonne pratique internationale : résilience opérationnelle et tolérance aux interruptions'
   - ref: FINRA-4370
-    articles: "Juridiction comparable : contenu minimal du plan de continuité d'une société de bourse"
+    articles: 'Juridiction comparable : contenu minimal du plan de continuité d''une société de bourse'
   - ref: ISO-22301
-    articles: "Norme internationale : analyse d'impact, stratégies de continuité, exercices et amélioration continue"
+    articles: 'Norme internationale : analyse d''impact, stratégies de continuité, exercices et amélioration continue'
 historique:
-  - version: "0.9"
-    date: 2026-10-20
-    objet: "Mise en forme : dates d'adoption et signatures reportées dans la fiche de maîtrise documentaire"
+  - version: '0.9'
+    date: '2026-12-02'
+    objet: mineur
     par: RCCI
-  - version: "0.9"
-    date: 2026-10-19
+  - version: '0.9'
+    date: '2026-10-20'
+    objet: 'Mise en forme : dates d''adoption et signatures reportées dans la fiche de maîtrise documentaire'
+    par: RCCI
+  - version: '0.9'
+    date: '2026-10-19'
     objet: Projet initial soumis au Conseil d'Administration
     par: RCCI
 notes_redaction:
-  - "Remplace les exigences minimales de l'article 20 de la Politique de gestion des risques (PC-POL-RIS-001). Les délais de reprise retenus (ordres dans la demi-journée, reprise complète en un jour ouvré) sont cohérents avec cet article."
-  - Convenir avec la BVMAC et le Dépositaire central de la procédure de secours applicable à un membre qui ne peut plus accéder à leurs systèmes (transmission des ordres, instructions de règlement), puis la reporter dans l'annexe [[annexe:A2]].
-  - Choisir le site de repli ponctuel (espace de travail partagé ou salle d'affaires à Yaoundé) et, si possible, un point d'appui à Douala près de la BVMAC.
-  - "Compléter l'annuaire de l'annexe [[annexe:A3]] et en remettre une copie papier à chaque membre de la cellule de crise avant l'entrée en vigueur."
+  - 'Remplace les exigences minimales de l''article 20 de la Politique de gestion des risques (PC-POL-RIS-001). Les délais de reprise retenus (ordres dans la demi-journée, reprise complète en un jour ouvré) sont cohérents avec cet article.'
+  - 'Convenir avec la BVMAC et le Dépositaire central de la procédure de secours applicable à un membre qui ne peut plus accéder à leurs systèmes (transmission des ordres, instructions de règlement), puis la reporter dans l''annexe [[annexe:A2]].'
+  - 'Choisir le site de repli ponctuel (espace de travail partagé ou salle d''affaires à Yaoundé) et, si possible, un point d''appui à Douala près de la BVMAC.'
+  - 'Compléter l''annuaire de l''annexe [[annexe:A3]] et en remettre une copie papier à chaque membre de la cellule de crise avant l''entrée en vigueur.'
 ---
 
 ## Titre I — Dispositions générales
@@ -310,4 +314,3 @@ Le présent plan remplace les exigences minimales de l'article 20 de la Politiqu
 ### Article 29 — Entrée en vigueur
 
 Le présent plan entre en vigueur à la date de son adoption par le Conseil d'Administration, indiquée dans la fiche de maîtrise documentaire.
-
