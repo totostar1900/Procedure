@@ -21,6 +21,10 @@ references:
     articles: "International good practice: fair treatment of client orders"
 historique:
   - version: "0.9"
+    date: 2026-12-03
+    objet: "Minor"
+    par: "RCCI"
+  - version: "0.9"
     date: 2026-10-20
     objet: "Formatting: adoption dates and signatures moved to the document control sheet"
     par: "RCCI"
@@ -33,7 +37,7 @@ notes_redaction:
   - "In the Guichet, the \"Secondary purchase\" journey states that the desk \"passes the order to the brokerage firm\". As Purpose Capital is a member of BVMAC, it transmits the order to the market itself: the wording in the Guichet must be corrected."
   - "Confirm with BVMAC the closing time of the pre-opening phase and the arrangements for order entry by members, then complete Appendix [[annexe:PC-POL-EXE-001/A1]] to the Best Execution Policy."
   - "The Code of Conduct (Article 33) only allows recorded channels. The Company does not currently record its telephone lines: until it does, an order may only be received by telephone in degraded mode, in accordance with the Business Continuity Plan."
-source: 1be0f84dcd062af5
+source: b90c5708b7715f21
 ---
 
 ## Title I — General provisions
@@ -178,8 +182,8 @@ The Guichet keeps the register of all orders: time-stamps of the intention, sign
 
 | Level | Who | What | When |
 | --- | --- | --- | --- |
-| First level | Desk | Checklist in Appendix [[annexe:A1]] before each transmission | For each order |
-| First level | Desk | Reconciliation of orders, executions and settlements (Appendix [[annexe:A4]]) | Daily |
+| First level | Desk (operations officer) | Checklist in Appendix [[annexe:A1]] before each transmission | For each order |
+| First level | Desk (operations officer) | Reconciliation of orders, executions and settlements (Appendix [[annexe:A4]]) | Daily |
 | Second level | RCCI | Consistency between signed order, transmitted order and contract note, on a sample | Monthly |
 | Second level | RCCI | Execution quality according to the scorecard in the Best Execution Policy: timeliness, chronological order, competitive quotes from SVTs, errors, complaints | Quarterly |
 
