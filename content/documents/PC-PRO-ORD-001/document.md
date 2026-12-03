@@ -1,26 +1,26 @@
 ---
 id: PC-PRO-ORD-001
-titre: Procédure de réception, transmission et exécution des ordres
+titre: 'Procédure de réception, transmission et exécution des ordres'
 type: Procédure
 domaine: Marchés
-version: "0.9"
+version: '0.9'
 statut: Projet
 confidentialite: Interne
 proprietaire: Directeur Général
 redige_par: Directeur des Marchés de Capitaux
 verifie_par: Responsable de la conformité et du contrôle interne (RCCI)
 approuve_par: Directeur Général
-date_approbation:
-date_effet:
+date_approbation: null
+date_effet: null
 prochaine_revue: 12 mois après adoption
-diffusion: Direction Générale, Direction des Marchés de Capitaux, Direction Commerciale, opérations (desk), RCCI
+diffusion: 'Direction Générale, Direction des Marchés de Capitaux, Direction Commerciale, opérations (desk), RCCI'
 public: false
-resume: Le chemin d'un ordre, de l'intention du client à l'avis d'opéré — signature, couverture, vérifications, transmission à la BVMAC, au spécialiste en valeurs du Trésor ou à la société de gestion, exécution, affectation, règlement-livraison — avec les règles propres à chaque marché, les annulations, les erreurs et les contrôles.
+resume: 'Le chemin d''un ordre, de l''intention du client à l''avis d''opéré — signature, couverture, vérifications, transmission à la BVMAC, au spécialiste en valeurs du Trésor ou à la société de gestion, exécution, affectation, règlement-livraison — avec les règles propres à chaque marché, les annulations, les erreurs et les contrôles.'
 references:
   - ref: RG-COSUMAF-2023
-    articles: Obligations des intermédiaires dans la réception et la transmission des ordres, primauté de l'intérêt du client
+    articles: 'Obligations des intermédiaires dans la réception et la transmission des ordres, primauté de l''intérêt du client'
   - ref: BVMAC-RM
-    articles: Réception, horodatage et transmission des ordres par les membres du marché
+    articles: 'Réception, horodatage et transmission des ordres par les membres du marché'
   - ref: BVMAC-AVIS-057-2023
     articles: Cotation journalière au fixing
   - ref: BVMAC-AVIS-058-2023
@@ -32,21 +32,25 @@ references:
   - ref: REG-02-24
     articles: Surveillance des opérations et paiements
   - ref: OICV-PRINCIPES
-    articles: "Bonne pratique internationale : traitement équitable des ordres des clients"
+    articles: 'Bonne pratique internationale : traitement équitable des ordres des clients'
 historique:
-  - version: "0.9"
-    date: 2026-10-20
-    objet: "Mise en forme : dates d'adoption et signatures reportées dans la fiche de maîtrise documentaire"
+  - version: '0.9'
+    date: '2026-12-03'
+    objet: mineur
     par: RCCI
-  - version: "0.9"
-    date: 2026-10-19
-    objet: Projet initial, aligné sur les parcours d'ordres du Guichet et sur la Politique de meilleure exécution
+  - version: '0.9'
+    date: '2026-10-20'
+    objet: 'Mise en forme : dates d''adoption et signatures reportées dans la fiche de maîtrise documentaire'
+    par: RCCI
+  - version: '0.9'
+    date: '2026-10-19'
+    objet: 'Projet initial, aligné sur les parcours d''ordres du Guichet et sur la Politique de meilleure exécution'
     par: Directeur des Marchés de Capitaux
 notes_redaction:
-  - La procédure met en œuvre la Politique de meilleure exécution (PC-POL-EXE-001), dont elle reprend les heures limites (Annexe [[annexe:PC-POL-EXE-001/A1]] de la politique) sans les répéter.
-  - "Dans le Guichet, le parcours « Achat secondaire » indique que le desk « passe l'ordre à la société de bourse ». Purpose Capital étant membre de la BVMAC, elle transmet elle-même l'ordre au marché : corriger le libellé du Guichet."
-  - Confirmer avec la BVMAC l'heure de clôture de la pré-ouverture et les modalités de saisie des ordres par les membres, puis compléter l'annexe [[annexe:PC-POL-EXE-001/A1]] de la Politique de meilleure exécution.
-  - "Le Code de bonne conduite (article 33) n'admet que des canaux enregistrés. La Société n'enregistre pas aujourd'hui ses lignes téléphoniques : tant que ce n'est pas le cas, un ordre ne peut être reçu par téléphone qu'en mode dégradé, selon le Plan de continuité d'activité."
+  - 'La procédure met en œuvre la Politique de meilleure exécution (PC-POL-EXE-001), dont elle reprend les heures limites (Annexe [[annexe:PC-POL-EXE-001/A1]] de la politique) sans les répéter.'
+  - 'Dans le Guichet, le parcours « Achat secondaire » indique que le desk « passe l''ordre à la société de bourse ». Purpose Capital étant membre de la BVMAC, elle transmet elle-même l''ordre au marché : corriger le libellé du Guichet.'
+  - 'Confirmer avec la BVMAC l''heure de clôture de la pré-ouverture et les modalités de saisie des ordres par les membres, puis compléter l''annexe [[annexe:PC-POL-EXE-001/A1]] de la Politique de meilleure exécution.'
+  - 'Le Code de bonne conduite (article 33) n''admet que des canaux enregistrés. La Société n''enregistre pas aujourd''hui ses lignes téléphoniques : tant que ce n''est pas le cas, un ordre ne peut être reçu par téléphone qu''en mode dégradé, selon le Plan de continuité d''activité.'
 ---
 
 ## Titre I — Dispositions générales
@@ -191,8 +195,8 @@ Le Guichet tient le registre de tous les ordres : horodatage de l'intention, de 
 
 | Niveau | Qui | Quoi | Quand |
 | --- | --- | --- | --- |
-| Premier niveau | Desk | Liste de vérification de l'annexe [[annexe:A1]] avant chaque transmission | À chaque ordre |
-| Premier niveau | Desk | Rapprochement des ordres, exécutions et règlements (Annexe [[annexe:A4]]) | Chaque jour |
+| Premier niveau | Desk (chargé des opérations) | Liste de vérification de l'annexe [[annexe:A1]] avant chaque transmission | À chaque ordre |
+| Premier niveau | Desk (chargé des opérations) | Rapprochement des ordres, exécutions et règlements (Annexe [[annexe:A4]]) | Chaque jour |
 | Second niveau | RCCI | Concordance ordre signé, ordre transmis, avis d'opéré sur un échantillon | Chaque mois |
 | Second niveau | RCCI | Qualité d'exécution selon la grille de la Politique de meilleure exécution : délais, ordre chronologique, mise en concurrence des SVT, erreurs, réclamations | Chaque trimestre |
 
@@ -203,4 +207,3 @@ Les bulletins, signatures, preuves de paiement, bordereaux, cotations, avis et e
 ### Article 23 — Entrée en vigueur
 
 La présente procédure entre en vigueur à la date de son approbation, indiquée dans la fiche de maîtrise documentaire. Elle est revue chaque année et à chaque changement des règles de marché.
-
