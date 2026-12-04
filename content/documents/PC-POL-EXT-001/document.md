@@ -3,43 +3,47 @@ id: PC-POL-EXT-001
 titre: Politique d'externalisation
 type: Politique
 domaine: Gouvernance
-version: "0.9"
+version: '0.9'
 statut: Projet
 confidentialite: Interne
 proprietaire: Directeur Général
 redige_par: Responsable de la conformité et du contrôle interne (RCCI)
 verifie_par: Directeur Général
 approuve_par: Conseil d'Administration
-date_approbation:
-date_effet:
+date_approbation: null
+date_effet: null
 prochaine_revue: 12 mois après adoption
-diffusion: Administrateurs, Direction Générale, directeurs, gestionnaires de contrats
+diffusion: 'Administrateurs, Direction Générale, directeurs, gestionnaires de contrats'
 public: false
-resume: Comment Purpose Capital S.A. décide de confier une activité à un prestataire, choisit ce prestataire, encadre le contrat et le suit, sans jamais perdre la maîtrise de ses obligations envers ses clients et la COSUMAF — fonctions critiques, diligences, clauses obligatoires, services en nuage, réversibilité et registre.
+resume: 'Comment Purpose Capital S.A. décide de confier une activité à un prestataire, choisit ce prestataire, encadre le contrat et le suit, sans jamais perdre la maîtrise de ses obligations envers ses clients et la COSUMAF — fonctions critiques, diligences, clauses obligatoires, services en nuage, réversibilité et registre.'
 references:
   - ref: RG-COSUMAF-2023
-    articles: "Qualification et habilitation des personnes agissant pour le compte de la Société (art. 15) ; pouvoirs d'enquête de la COSUMAF auprès des tiers et inopposabilité du secret professionnel (art. 36, 39 et 40) ; approbation préalable des modifications du programme d'activités (art. 77) ; vérification de l'identité des clients par la Société (art. 94 et 98)"
+    articles: 'Qualification et habilitation des personnes agissant pour le compte de la Société (art. 15) ; pouvoirs d''enquête de la COSUMAF auprès des tiers et inopposabilité du secret professionnel (art. 36, 39 et 40) ; approbation préalable des modifications du programme d''activités (art. 77) ; vérification de l''identité des clients par la Société (art. 94 et 98)'
   - ref: LOI-CM-2024-017
-    articles: Obligations à l'égard des sous-traitants, sécurité des données, transfert de données hors du Cameroun soumis à un niveau de protection équivalent et à autorisation préalable
+    articles: 'Obligations à l''égard des sous-traitants, sécurité des données, transfert de données hors du Cameroun soumis à un niveau de protection équivalent et à autorisation préalable'
   - ref: REG-02-24
-    articles: Responsabilité de la Société pour les mesures de vigilance, même lorsqu'elle recourt à des tiers
+    articles: 'Responsabilité de la Société pour les mesures de vigilance, même lorsqu''elle recourt à des tiers'
   - ref: OICV-EXT-2021
-    articles: "Bonne pratique internationale : sept principes applicables à l'externalisation par les intermédiaires de marché"
+    articles: 'Bonne pratique internationale : sept principes applicables à l''externalisation par les intermédiaires de marché'
   - ref: ABE-EXT-2019
-    articles: "Bonne pratique étrangère : fonctions critiques, analyse préalable, clauses contractuelles, registre, stratégies de sortie"
+    articles: 'Bonne pratique étrangère : fonctions critiques, analyse préalable, clauses contractuelles, registre, stratégies de sortie'
 historique:
-  - version: "0.9"
-    date: 2026-10-20
-    objet: "Mise en forme : dates d'adoption et signatures reportées dans la fiche de maîtrise documentaire"
+  - version: '0.9'
+    date: '2026-12-04'
+    objet: mineur
     par: RCCI
-  - version: "0.9"
-    date: 2026-10-19
+  - version: '0.9'
+    date: '2026-10-20'
+    objet: 'Mise en forme : dates d''adoption et signatures reportées dans la fiche de maîtrise documentaire'
+    par: RCCI
+  - version: '0.9'
+    date: '2026-10-19'
     objet: Projet initial soumis au Conseil d'Administration
     par: RCCI
 notes_redaction:
-  - Le Règlement général de la COSUMAF ne contient pas de disposition expresse sur l'externalisation par les intermédiaires. La politique s'appuie sur les pouvoirs de contrôle de la COSUMAF, sur l'obligation d'approbation des modifications du programme d'activités et sur les principes de l'OICV de 2021. Vérifier auprès de la COSUMAF si l'externalisation d'une fonction critique doit lui être notifiée ou soumise à approbation.
-  - La loi camerounaise n° 2024/017 sur la protection des données personnelles est entrée en vigueur le 23 juin 2026. Les services en nuage utilisés aujourd'hui (messagerie et bureautique, site internet, référentiel documentaire) hébergent des données hors du Cameroun. Faire l'inventaire des données concernées et engager les démarches d'autorisation auprès de l'autorité de protection des données.
-  - Compléter le registre (Annexe [[annexe:A5]]) avec les contrats existants dans le mois suivant l'adoption, et les mettre en conformité avec l'annexe [[annexe:A3]] à leur prochain renouvellement.
+  - 'Le Règlement général de la COSUMAF ne contient pas de disposition expresse sur l''externalisation par les intermédiaires. La politique s''appuie sur les pouvoirs de contrôle de la COSUMAF, sur l''obligation d''approbation des modifications du programme d''activités et sur les principes de l''OICV de 2021. Vérifier auprès de la COSUMAF si l''externalisation d''une fonction critique doit lui être notifiée ou soumise à approbation.'
+  - 'La loi camerounaise n° 2024/017 sur la protection des données personnelles est entrée en vigueur le 23 juin 2026. Les services en nuage utilisés aujourd''hui (messagerie et bureautique, site internet, référentiel documentaire) hébergent des données hors du Cameroun. Faire l''inventaire des données concernées et engager les démarches d''autorisation auprès de l''autorité de protection des données.'
+  - 'Compléter le registre (Annexe [[annexe:A5]]) avec les contrats existants dans le mois suivant l''adoption, et les mettre en conformité avec l''annexe [[annexe:A3]] à leur prochain renouvellement.'
 ---
 
 ## Titre I — Dispositions générales
@@ -150,7 +154,7 @@ Certains grands fournisseurs de services en ligne proposent des conditions gén�
 
 ### Article 14 — Règles particulières
 
-Pour tout service informatique externalisé, et en particulier pour les services en nuage :
+Pour tout service informatique externalisé, et en particulier pour les services en nuage (serveur informatique à distance utiliser pour stocker, gérer et traiter les données) :
 
 1. **Classement des données** : la Société identifie les données confiées au prestataire : données des clients, données financières, informations privilégiées, données internes.
 2. **Localisation et transferts** : tout hébergement ou traitement de données personnelles hors du Cameroun est précédé d'une analyse du niveau de protection du pays concerné et, lorsque la loi l'exige, de l'autorisation préalable de l'autorité de protection des données.
@@ -195,4 +199,3 @@ Les contrats en cours à la date d'adoption de la présente politique sont inscr
 La politique est revue au moins une fois par an, et à chaque évolution significative de la réglementation ou du recours de la Société à des prestataires. Toute modification est approuvée par le Conseil d'Administration.
 
 La présente politique entre en vigueur à la date de son adoption par le Conseil d'Administration, indiquée dans la fiche de maîtrise documentaire.
-
