@@ -15,6 +15,10 @@ references:
     articles: "Foreign good practice: critical functions, prior analysis, contractual clauses, register, exit strategies"
 historique:
   - version: "0.9"
+    date: 2026-12-04
+    objet: "Minor change"
+    par: "RCCI"
+  - version: "0.9"
     date: 2026-10-20
     objet: "Formatting: adoption dates and signatures moved to the document control sheet"
     par: "RCCI"
@@ -26,7 +30,7 @@ notes_redaction:
   - "The COSUMAF General Regulation contains no express provision on outsourcing by intermediaries. The policy relies on COSUMAF's supervisory powers, on the requirement for approval of changes to the programme of activities and on the 2021 IOSCO principles. Check with COSUMAF whether the outsourcing of a critical function must be notified to it or submitted for its approval."
   - "Cameroonian Law No. 2024/017 on personal data protection entered into force on 23 June 2026. The cloud services currently in use (e-mail and office software, website, document repository) host data outside Cameroon. Draw up an inventory of the data concerned and initiate the authorisation process with the data protection authority."
   - "Complete the register (Appendix [[annexe:A5]]) with existing contracts within one month of adoption, and bring them into line with Appendix [[annexe:A3]] at their next renewal."
-source: 1190734cadc5ad7d
+source: e4333286ab0c328e
 ---
 
 ## Title I — General provisions
@@ -137,7 +141,7 @@ Some large online service providers offer non-negotiable standard terms. The Com
 
 ### Article 14 — Specific rules
 
-For any outsourced IT service, and in particular for cloud services:
+For any outsourced IT service, and in particular for cloud services (remote computer servers used to store, manage and process data):
 
 1. **Data classification**: the Company identifies the data entrusted to the service provider: client data, financial data, inside information, internal data.
 2. **Location and transfers**: any hosting or processing of personal data outside Cameroon is preceded by an analysis of the level of protection in the country concerned and, where required by law, by the prior authorisation of the data protection authority.
@@ -182,4 +186,3 @@ Contracts in progress at the date of adoption of this policy are entered in the 
 The policy is reviewed at least once a year, and whenever there is a significant change in the regulations or in the Company's use of service providers. Any amendment is approved by the Board of Directors.
 
 This policy enters into force on the date of its adoption by the Board of Directors, as stated in the document control sheet.
-
