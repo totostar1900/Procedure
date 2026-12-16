@@ -36,6 +36,10 @@ references:
 historique:
   - version: '0.9'
     date: '2026-12-16'
+    objet: Valide
+    par: Directeur Général
+  - version: '0.9'
+    date: '2026-12-16'
     objet: valide
     par: Directeur Général
   - version: '0.9'
